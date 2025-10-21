@@ -1,0 +1,22 @@
+==============================================================================
+|                                                                            |
+|   Voce pega na mao o Fragmento de quitina e vai em direcao ao portao...    |
+|   Entretanto, uma cratera surge nos seus pes e voce cai imediatamente em   |
+|   uma pilha de esterco.                                                    |
+|                                                                            |
+|   Uma voz grossa surge de baixo da terra.                                  |
+|                                                                            |
+|   "Quem ousa arruinar minha preciosa terra?"                               |
+|                                                                            |
+|   Voce treme de medo, mas precisa agir rapido.                             |
+|                                                                            |
+==============================================================================
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#16: Tentar pular/fugir para cima onde esta o portao.
+#17: Manter-se firme e tentar derrotar a criatura.
+      
+==============================================================================

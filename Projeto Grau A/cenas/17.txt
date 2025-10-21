@@ -1,0 +1,23 @@
+m
+==============================================================================
+|                                                                            |
+|   Seus sentidos retornam ao foco, e o cheiro rancoso que sentia antes se   |
+|   torna quase insuportavel. O chao eh um pantano de lodo e detritos        |
+|   organicos. No centro, sobre uma montanha de lixo, uma criatura grotesca  |
+|   se vira lentamente em sua direcao.                                       |
+|                                                                            |
+|   E o Comedor de Estrume, um besouro gigantesco e inchado, coberto por     |
+|   uma imundice que parece viva. Suas mandibulas, fortes o suficiente para  |
+|   esmagar pedra, estalam com fome. Ele te ve nao como uma ameaca, mas      |
+|   como sua proxima refeicao. O confronto pela sua ascensao eh inevitavel.  |
+|                                                                            |
+==============================================================================
+
+M: S
+N: Comedor de Estrume
+H: 10
+E: 25
+S: 8
+T: 250
+I: Amuleto do Sobrevivente;r;1;0;-1
+20;999

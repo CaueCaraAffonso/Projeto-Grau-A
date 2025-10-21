@@ -1,0 +1,17 @@
+==============================================================================
+|                                                                            |
+|   Sua sorte eh incrivel! Com um movimento preciso, voce consegue deslizar  |
+|   o ferrao para fora dos pedregulhos sem causar nenhum dano a parede. A    |
+|   arma eh leve, letal e parece uma extensao do seu proprio corpo.          |
+|                                                                            |
+==============================================================================
+
+I: Ferrao de Vespa;w;1;2;1
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#6: Empunhando sua nova arma, voce segue em frente com mais confianca.
+      
+==============================================================================

@@ -1,0 +1,29 @@
+=============================================================================
+|                                                                           |
+|   Apos uma longa caminhada voce se depara com um tunel estreito que logo  |
+|   se alarga, revelando uma pequena camara subterranea. As paredes umidas  |
+|   brilham com a luz fantasmagorica de aglomerados de fungos azulados,     |
+|   pintando o ambiente com sombras dancantes. O ar eh pesado, com o cheiro |
+|   de terra molhada e do ciclo eterno de decomposicao.                     |
+|                                                                           |
+|   Voce se depara com uma bifurcacao.                                      |
+|                                                                           |
+|   A sua esquerda, uma passagem mais larga parece ser o caminho principal, |
+|   uma trilha visivelmente mais percorrida por outros antes de voce.       |
+|   Parece a rota mais direta e segura para continuar sua ascensao.         |
+|                                                                           |
+|   A sua direita, no entanto, uma fenda escura e apertada chama sua        |
+|   atencao. De suas profundezas, voce ouve um som baixo e intermitente,    |
+|   como algo se arrastando lentamente sobre a pedra. Eh um som que promete |
+|   tanto perigos desconhecidos quanto segredos ocultos.                    |
+|                                                                           |
+=============================================================================
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#7: Seguir pelo caminho seguro da esquerda.
+#8: Investigar o som suspeito no caminho da direita.
+      
+==============================================================================

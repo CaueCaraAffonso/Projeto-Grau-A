@@ -1,0 +1,23 @@
+==============================================================================
+|                                                                            |
+|   A curiosidade vence o medo. Voce se espreme pela fenda escura, o som de  |
+|   arrastar ficando mais alto a cada passo. O tunel se abre em uma pequena  |
+|   gruta secreta, iluminada por um unico cogumelo luminescente.             |
+|                                                                            |
+|   No centro, um veio de ambar na parede goteja lentamente, e o som que     |
+|   voce ouviu era apenas o eco da seiva petrificada caindo no chao.         |
+|   Espalhados pela gruta, estao os restos de um inseto muito antigo que     |
+|   carregava um saco de Geo. E o seu dia de sorte.                          |
+|                                                                            |
+==============================================================================
+
+T: 50
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#10: Coletar o tesouro e seguir por um atalho que se conecta a trilha principal.
+#7: Voltar para a bifurcacao e Seguir pelo caminho seguro da esquerda.
+      
+==============================================================================

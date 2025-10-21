@@ -1,0 +1,24 @@
+==============================================================================
+|                                                                            |
+|   Seus proximos passos o trazem ao mesmo lugar: uma camara mais ampla,     |
+|   que parece ser um antigo entroncamento de tuneis.                        |
+|                                                                            |
+|   A sua frente, o caminho principal para a ascensao esta bloqueado. Um     |
+|   portao macico, feito da carapaca iridescente de algum inseto colossal,   |
+|   impede a passagem. Nao ha frestas ou fechaduras visiveis; ele parece     |
+|   selado por uma forca antiga.                                             |
+|                                                                            |
+|   A direita do portao, no entanto, uma passagem mais estreita e escura     |
+|   parece ser o unico outro caminho. Um cheiro adocicado e rancoso emana    |
+|   de la, como um ninho. Parece ser a unica forma de encontrar um jeito de  |
+|   passar pelo portao.                                                      |
+|                                                                            |
+==============================================================================
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#11: Investigar a passagem escura ao lado do portao.
+      
+==============================================================================

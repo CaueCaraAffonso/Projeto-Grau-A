@@ -1,0 +1,27 @@
+==============================================================================
+|                                                                            |
+|   Voce segue pela passagem estreita, e o cheiro adocicado e rancoso se     |
+|   intensifica a cada passo. As paredes sao cobertas por uma secrecao       | 
+|   pegajosa e brilhante, e o chao esta forrado com cascas de ovos vazias e  |
+|   restos de carapacas de pequenos insetos.                                 |
+|                                                                            |
+|   O tunel se abre em um covil espacoso e nauseante. No centro, pulsando    |
+|   em um ritmo lento, esta a fonte do cheiro: uma Larva-Mae gigantesca.     |
+|   Ela eh pelo menos cinco vezes maior que a criatura que voce encontrou    |
+|   antes, e guarda um aglomerado de ovos que brilham suavemente.            |
+|                                                                            |
+|   Ao lado dos ovos, cravado na parede de biomassa, ha um pedaco de         |
+|   quitina longo e afiado. Parece ser exatamente o que voce precisa para    |
+|   operar o mecanismo do grande portao. A criatura esta distraida,          |
+|   cuidando de sua prole. Esta eh a sua chance de se preparar antes de      |
+|   atacar.                                                                  |
+|                                                                            |
+==============================================================================
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#12: Avançar para confrontar a Larva-Mae.
+      
+==============================================================================

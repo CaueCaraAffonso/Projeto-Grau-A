@@ -1,0 +1,20 @@
+==============================================================================
+|                                                                            |
+|   Que azar! No momento em que voce puxa o ferrao, os pedregulhos e terra   |
+|   se desmoronam. Uma chuva de pedras pesadas cai sobre voce.               |
+|                                                                            |
+|   Apesar da lesao e poeira, a arma continua afiada! Voce consegue uma      |
+|   nova arma a troco de um pouco de sangue.                                 |
+|                                                                            |
+==============================================================================
+
+FLAG: PERDE_ENERGIA 2
+I: Ferrao de Vespa;w;1;2;1
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#6: Ferido porem motivado, voce segue em frente empunhando sua nova arma!
+      
+==============================================================================

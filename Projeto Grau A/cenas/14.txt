@@ -1,0 +1,19 @@
+==============================================================================
+|                                                                            |
+|   Com o Fragmento de Quitina em sua posse, voce refaz seus passos, saindo  |
+|   do covil fetido e retornando para a camara do grande portao.             |
+|                                                                            |
+|   Voce se posiciona novamente diante do colossal Portao de Quitina.        |
+|   Agora, com o Fragmento em maos, voce nota um detalhe que havia passado   |
+|   despercebido: um entalhe quase invisivel no centro do portao, com o      |
+|   formato exato do item que voce carrega.                                  |
+|                                                                            |
+==============================================================================
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#15: Usar o Fragmento de Quitina no entalhe do portao.
+      
+==============================================================================

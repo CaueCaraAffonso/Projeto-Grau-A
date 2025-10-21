@@ -1,0 +1,20 @@
+m
+==============================================================================
+|                                                                            |
+|   Voce avanca com determinacao. O som dos seus passos na biomassa          |
+|   pegajosa alerta a criatura, que se vira em sua direcao, soltando um      |
+|   guincho agudo e protetor. As placas em seu corpo se enrijecem, e ela     |
+|   se prepara para o ataque.                                                |
+|                                                                            |
+|   A batalha pela chave do portao e pelo seu futuro comeca agora.           |
+|                                                                            |
+==============================================================================
+
+M: S
+N: Larva-Mae
+H: 7
+E: 10
+S: 5
+T: 40
+I: Fragmento de Quitina Afiado;c;0;0;0
+13;999

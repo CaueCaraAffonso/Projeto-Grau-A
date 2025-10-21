@@ -1,0 +1,21 @@
+m
+==============================================================================
+|                                                                            |
+|   Voce escolhe o caminho da esquerda. A passagem larga e bem demarcada     |
+|   parece promissora, e por um momento, a jornada parece simples. No        |
+|   entanto, ao contornar uma rocha coberta de musgo, voce se depara com um  |
+|   obstaculo.                                                               |
+|                                                                            |
+|   Uma Larva Errante, gorda e palida, bloqueia completamente a passagem.    |
+|   Ela se vira lentamente em sua direcao, o corpo ondulando, e nao parece   |
+|   ter intencao de sair do caminho. Voce tera que lutar para passar.        |
+|                                                                            |
+==============================================================================
+
+N: Larva Errante
+H: 5
+E: 4
+S: 3
+T: 15
+P: 0
+9;999

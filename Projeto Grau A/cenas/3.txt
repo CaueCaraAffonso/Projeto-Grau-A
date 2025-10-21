@@ -1,0 +1,23 @@
+==============================================================================
+|                                                                            |
+|   Seguir em frente.                                                        |
+|                                                                            |
+|   Seguindo o caminho de corpos das suas irmas, voce avista algo brilhante  |
+|   preso em uma parede de pedregulhos e terra.                              |
+|                                                                            |
+|   Eh um ferrao de vespa perfeitamente preservado, longo e afiado como uma  |
+|   agulha de vidro. Poderia ser uma arma excelente.                         |
+|                                                                            |
+|   Contudo, a parede de ambar esta repleta de rachaduras. Tentar remover o  |
+|   ferrao com forca pode fazer tudo desabar sobre voce. Sera preciso um     |
+|   toque de sorte para retira-lo em seguranca.                              |
+|                                                                            |
+==============================================================================
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#100: Testar a sua sorte
+      
+==============================================================================

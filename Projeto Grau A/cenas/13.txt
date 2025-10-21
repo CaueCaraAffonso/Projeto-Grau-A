@@ -1,0 +1,24 @@
+==============================================================================
+|                                                                            |
+|   Com um guincho final e prolongado, a colossal Larva-Mae tomba para o     |
+|   lado, seu corpo massivo finalmente imovel. O covil, antes barulhento e   |
+|   ameacador, agora esta mergulhado em um silencio pesado. Voce conseguiu.  |
+|                                                                            |
+|   Voce se aproxima do ninho agora desprotegido. Cravado na parede de       |
+|   biomassa, o Fragmento de Quitina Afiado brilha sob a luz dos fungos. E   |
+|   a chave para o seu progresso, a recompensa pela sua bravura.             |
+|                                                                            |
+|   Alem disso, a carapaca da criatura parece resistente. Voce a amarra em   |
+|   seu braco.                                                               |
+|                                                                            |
+==============================================================================
+
+I: Escudo de Carapaca;r;1;-1;0
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#14: Pegar o Fragmento de Quitina e voltar ao portao.
+      
+==============================================================================

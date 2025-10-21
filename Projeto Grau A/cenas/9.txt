@@ -1,0 +1,17 @@
+==============================================================================
+|                                                                            |
+|   Com um ultimo golpe, a carapaca da Larva Errante se parte. A criatura    |
+|   tomba, inerte, e o caminho a sua frente esta finalmente livre. Voce      |
+|   conseguiu superar seu primeiro desafio real na jornada.                  |
+|                                                                            |
+==============================================================================
+
+T: 10
+
+			+----------------------------+
+			|        SUAS OPCOES         |
+       			+----------------------------+
+
+#10: Seguir caminho
+      
+==============================================================================
